@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-07T07:21:04.878425",
+  "run_at": "2026-12-14T13:24:10.916351",
   "results": {
     "total": 24,
-    "success": 20,
+    "success": 19,
     "changed": 0,
-    "failed": 4,
+    "failed": 5,
     "skipped": 0
   },
   "changed": [],
-  "duration_sec": 101
+  "duration_sec": 93
 }
